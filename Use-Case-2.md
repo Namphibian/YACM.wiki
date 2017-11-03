@@ -1,4 +1,4 @@
-**Use Case 2:**
+**Introduction:**
 
 Mobile devices are part of everyday life. However the reality is also that these devices still suffer from limited bandwidth, constrained memory and other constraints on the device.
 
