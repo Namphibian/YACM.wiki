@@ -1,4 +1,4 @@
-**Use Case 1:**
+**Introduction:**
 
 A consumer using the API periodically to maintain a copy of the providers customers.
 
