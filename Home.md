@@ -16,16 +16,16 @@ A more detailed discussion around this can be found at  this [must read blog](ht
 
 Thus in the design I am proposing we do not expose CRUD type interfaces but a more coarse grained interface. This allows me to record business events.  These events will provide a client with enough information to remain in a synchronized state.
 
-The following events are exposed:
+**The following events are exposed:**
 1. Customer Enrollment: A new customer is created, this allows you to keep track and query the history of new customer i.e. creation.
 2. Customer Exit: A customer exits the business and has been removed from the system. This will allow you to keep track and query delete events
 3. Customer Address Change: A customer updated their address information. This allows updates to be tracked and queried.
 4. Customer Details Change: A customer updated their personal details.This allows updates to be tracked and queried.
 
-Conclusion:
+**Conclusion:**
 
 By using a coarser grain API we were able to expose finer grained event to use in tracking changes to the resources in the API. A consumer can choose what to track and can query different synchronization paths in parallel e.g. they can run person and address updates in parallel. This allows higher throughput.
 
-Proposed enhancements:
+**Proposed enhancements:**
 
 We need to be able to throttle client. As these synchronizations can be big we need to be able to send a HTTP response code back to clients saying you are being throttled back of. A request to implement this [has been raised.](https://github.com/Namphibian/YACM/issues/4)
